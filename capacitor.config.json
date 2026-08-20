@@ -1,0 +1,9 @@
+{
+  "appId": "com.lilking.app",
+  "appName": "[𒋲ᬼ⃟ ⏳乂𝑳𝑰𝑳𓂀𝑲𝑰𝑵𝑮乂༉ᬼ⃟👑𝑱𝑨𝑷 ⋆]",
+  "webDir": "inconnuboy",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
